@@ -1,0 +1,80 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-responsive-mobile-first-marketing-website-for-sabs-kitchen-tiffin-service-with-clearly-presented-service-details-business-name-offerings-prices-including-delivery-charges-phone-number-areas-served-opening-hours-and-business-location",
+      "featureTitle": "Build a responsive, mobile-first marketing website for “Sabs Kitchen” tiffin service with clearly presented service details: business name, offerings, prices (including delivery charges), phone number, areas served, opening hours, and business location.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-clear-call-to-action-interactions-for-contacting-sabs-kitchen-a-click-to-call-phone-link-tel-and-a-copy-to-clipboard-option-for-the-phone-number",
+      "featureTitle": "Add clear call-to-action interactions for contacting Sabs Kitchen: a click-to-call phone link (tel:) and a copy-to-clipboard option for the phone number.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-coherent-distinct-visual-theme-for-the-site-colors-typography-spacing-and-component-styling-and-apply-it-consistently-across-sections-avoid-a-blue-purple-dominant-palette",
+      "featureTitle": "Create a coherent, distinct visual theme for the site (colors, typography, spacing, and component styling) and apply it consistently across sections. Avoid a blue/purple-dominant palette.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-generated-static-image-assets-placed-under-frontend-public-assets-generated-and-display-them-on-the-homepage-e-g-a-hero-banner-illustration-and-a-simple-logo-mark-without-routing-images-through-the-backend",
+      "featureTitle": "Add generated static image assets (placed under frontend/public/assets/generated) and display them on the homepage (e.g., a hero banner/illustration and a simple logo mark) without routing images through the backend.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

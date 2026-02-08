@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Single-page marketing website for Sabs Kitchen tiffin service with hero section, pricing cards, service details (areas, hours, contact), location info, and CTA sections with click-to-call and copy-to-clipboard functionality.",
+  "frontend/src/index.css": "Global styles with warm terracotta and saffron OKLCH color palette for both light and dark modes, avoiding blue/purple tones.",
+  "frontend/tailwind.config.js": "Tailwind configuration with Inter font family and extended theme tokens matching the warm color system.",
+  "frontend/index.html": "HTML entry point with updated meta description and title for SEO optimization."
+}

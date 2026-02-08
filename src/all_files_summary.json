@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Defines an empty Motoko actor with no methods.",
+  "feature_evidence.json": "Lists implemented features, involved files, components, and test IDs for the Sabs Kitchen website.",
+  "frontend-file-summaries.txt": "Contains short summaries describing the purpose of key frontend files.",
+  "frontend/index.css": "Applies Tailwind layers and theme variables using a warm OKLCH palette for light and dark modes.",
+  "frontend/index.html": "HTML entry point setting SEO meta tags and loading the React app.",
+  "frontend/src/App.tsx": "Main React component rendering the Sabs Kitchen marketing site with hero content, pricing, service info, and phone CTA actions.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages a backend actor instance tied to Internet Identity authentication.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides React context and logic for handling Internet Identity login, identity persistence, and status state.",
+  "frontend/src/index.css": "Global Tailwind-based styles defining a warm terracotta/saffron OKLCH color theme for light and dark modes.",
+  "frontend/src/main.tsx": "Application entry point rendering the app with React Query and Internet Identity providers.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme colors, typography, container settings, and animations using OKLCH variables.",
+  "project_state.json": "Defines the project state for the Sabs Kitchen website, including existing features, new requests, required images, and generated assets. Captures current requirements, versions, and metadata for build planning."
+}

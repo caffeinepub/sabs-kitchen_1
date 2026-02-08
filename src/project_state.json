@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Website for Sabs Kitchen tiffin service with pricing, contact details, service areas, hours, and business location.",
+  "existing_features": [
+    {
+      "id": "feature-build-a-responsive-mobile-first-marketing-website-for-sabs-kitchen-tiffin-service-with-clearly-presented-service-details-business-name-offerings-prices-including-delivery-charges-phone-number-areas-served-opening-hours-and-business-location",
+      "title": "Build a responsive, mobile-first marketing website for “Sabs Kitchen” tiffin service with clearly presented service details: business name, offerings, prices (including delivery charges), phone number, areas served, opening hours, and business location.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-clear-call-to-action-interactions-for-contacting-sabs-kitchen-a-click-to-call-phone-link-tel-and-a-copy-to-clipboard-option-for-the-phone-number",
+      "title": "Add clear call-to-action interactions for contacting Sabs Kitchen: a click-to-call phone link (tel:) and a copy-to-clipboard option for the phone number.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-coherent-distinct-visual-theme-for-the-site-colors-typography-spacing-and-component-styling-and-apply-it-consistently-across-sections-avoid-a-blue-purple-dominant-palette",
+      "title": "Create a coherent, distinct visual theme for the site (colors, typography, spacing, and component styling) and apply it consistently across sections. Avoid a blue/purple-dominant palette.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-generated-static-image-assets-placed-under-frontend-public-assets-generated-and-display-them-on-the-homepage-e-g-a-hero-banner-illustration-and-a-simple-logo-mark-without-routing-images-through-the-backend",
+      "title": "Add generated static image assets (placed under frontend/public/assets/generated) and display them on the homepage (e.g., a hero banner/illustration and a simple logo mark) without routing images through the backend.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a website for Sabs Kitchen tiffin service including breakfast (3900+100 delivery), lunch & dinner (4200+100 delivery), phone number (9155376148), areas served (Akshaya Nagar, BTM Layout, HSR, JP Nagar), opening time (8 AM–7 PM, Mon–Sat), and business location (SNN Raj Serenity, Akshay Nagar).",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Warm, appetizing tiffin/Indian home-style meal hero illustration with flat, modern style (sabs-kitchen-hero.dim_1600x900.png)\n- Minimal logo mark with a lunchbox/tiffin icon feel, clean vector-like look on transparent background (sabs-kitchen-logo.dim_512x512.png)",
+  "generatedImages": [
+    {
+      "filename": "sabs-kitchen-hero.dim_1600x900.png",
+      "description": "Warm, appetizing tiffin/Indian home-style meal hero illustration with flat, modern style",
+      "targetWidth": 1600,
+      "targetHeight": 900
+    },
+    {
+      "filename": "sabs-kitchen-logo.dim_512x512.png",
+      "description": "Minimal logo mark with a lunchbox/tiffin icon feel, clean vector-like look on transparent background",
+      "targetWidth": 512,
+      "targetHeight": 512
+    }
+  ],
+  "projectName": "Sabs Kitchen",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

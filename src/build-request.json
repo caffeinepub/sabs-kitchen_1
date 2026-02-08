@@ -1,0 +1,92 @@
+{
+  "kind": "build_request",
+  "title": "Create marketing website for Sabs Kitchen tiffin service",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Build a responsive, mobile-first marketing website for “Sabs Kitchen” tiffin service with clearly presented service details: business name, offerings, prices (including delivery charges), phone number, areas served, opening hours, and business location.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website for tiffin service of Sabs kitchen, breakfast price is 3900+100 including delivery charges and Lunch and dinner price is 4200+ 100 including delivery charge . Phone No- 9155376148\nArea served- Akshaya Nagar, BTM Layout, HSR, JP Nagar\nOpening Time- 8 AM to 7 PM ( Monday-Saturday)\n\nBusiness location is SNN Raj Serenity Akshay Nagar"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The homepage includes the business name “Sabs Kitchen” and describes it as a tiffin service.",
+        "The homepage displays pricing for Breakfast and for Lunch & Dinner, each explicitly stating delivery charges are included (as provided).",
+        "The homepage displays the phone number 9155376148 in a prominent contact section.",
+        "The homepage lists areas served: Akshaya Nagar, BTM Layout, HSR, JP Nagar.",
+        "The homepage lists opening hours: 8 AM to 7 PM, Monday–Saturday.",
+        "The homepage displays the business location: SNN Raj Serenity, Akshay Nagar.",
+        "Layout is usable on mobile and desktop without horizontal scrolling."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add clear call-to-action interactions for contacting Sabs Kitchen: a click-to-call phone link (tel:) and a copy-to-clipboard option for the phone number.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Phone No- 9155376148"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking the primary phone CTA uses a tel: link to 9155376148.",
+        "Users can copy the phone number to clipboard via a visible control, with a success confirmation in the UI."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a coherent, distinct visual theme for the site (colors, typography, spacing, and component styling) and apply it consistently across sections. Avoid a blue/purple-dominant palette.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The site uses a consistent design system (type scale, spacing, button styles, cards/sections).",
+        "Primary/brand colors are not predominantly blue/purple."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Add generated static image assets (placed under frontend/public/assets/generated) and display them on the homepage (e.g., a hero banner/illustration and a simple logo mark) without routing images through the backend.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Images exist under frontend/public/assets/generated and are referenced directly by the frontend.",
+        "The homepage includes at least one hero image and one logo/mark image from the generated assets."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use English for all user-facing text.",
+    "Frontend must not modify any files under frontend/src/components/ui or other immutable paths listed in SYSTEM_CONTEXT.",
+    "Backend must remain a single Motoko actor (no additional backend services)."
+  ],
+  "nonGoals": [
+    "Online payments or subscription checkout flow.",
+    "Third-party authentication (only Internet Identity is supported, and it is not required for this site).",
+    "Real-time chat or messaging.",
+    "Maps/geolocation integration (no embedded map requirements were provided)."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Warm, appetizing tiffin/Indian home-style meal hero illustration with flat, modern style (sabs-kitchen-hero.dim_1600x900.png)",
+      "Minimal logo mark with a lunchbox/tiffin icon feel, clean vector-like look on transparent background (sabs-kitchen-logo.dim_512x512.png)"
+    ],
+    "edits": []
+  }
+}

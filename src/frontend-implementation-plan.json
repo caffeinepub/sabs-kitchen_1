@@ -1,0 +1,102 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Sabs Kitchen tiffin service marketing website (frontend)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement a responsive, mobile-first homepage that clearly presents Sabs Kitchen tiffin service details (offerings, prices incl. delivery, phone, areas served, hours, and location).",
+      "acceptanceCriteria": [
+        "The homepage includes the business name “Sabs Kitchen” and describes it as a tiffin service.",
+        "The homepage displays pricing for Breakfast and for Lunch & Dinner, each explicitly stating delivery charges are included (as provided).",
+        "The homepage displays the phone number 9155376148 in a prominent contact section.",
+        "The homepage lists areas served: Akshaya Nagar, BTM Layout, HSR, JP Nagar.",
+        "The homepage lists opening hours: 8 AM to 7 PM, Monday–Saturday.",
+        "The homepage displays the business location: SNN Raj Serenity, Akshay Nagar.",
+        "Layout is usable on mobile and desktop without horizontal scrolling."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the single-page marketing homepage layout with clear sections (hero/intro, offerings & pricing, areas served, opening hours, location, contact) and mobile-first responsive structure. Use shadcn-ui components (e.g., Card, Button) for consistent section blocks and CTAs; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Ensure the document metadata supports the marketing homepage (title already set to Sabs Kitchen; add/adjust meta description text in English for the tiffin service if missing)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add primary contact CTAs: click-to-call tel: link and copy-to-clipboard phone number with UI confirmation.",
+      "acceptanceCriteria": [
+        "Clicking the primary phone CTA uses a tel: link to 9155376148.",
+        "Users can copy the phone number to clipboard via a visible control, with a success confirmation in the UI."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add a prominent contact section including a primary click-to-call CTA using a tel: link for 9155376148 and a copy-to-clipboard control with a visible success confirmation. Use shadcn-ui components (e.g., Button, Toast/Sonner if available) to present CTAs and feedback; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useCopyToClipboard.ts",
+          "operation": "create",
+          "description": "Create a small React hook to copy the phone number to the clipboard and expose success/error state to drive the UI confirmation."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Define and apply a warm, coherent visual theme (typography, spacing, colors, component styling) that avoids a blue/purple-dominant palette.",
+      "acceptanceCriteria": [
+        "The site uses a consistent design system (type scale, spacing, button styles, cards/sections).",
+        "Primary/brand colors are not predominantly blue/purple."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Create global Tailwind + CSS variable theming (shadcn-style tokens) using a warm palette (e.g., terracotta/saffron/neutral) and consistent base typography/spacing utilities so all sections share a unified design. Avoid blue/purple-dominant primary/accent colors."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions only as needed to support the warm brand palette and consistent typography/spacing scale used by the homepage (keep changes aligned with existing token-based color approach)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Apply the theme consistently across homepage sections (spacing rhythm, headings, cards, buttons). Use shadcn-ui components where appropriate to standardize styling; verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Add generated static image assets under frontend/public/assets/generated and display at least one hero image and one logo/mark on the homepage without using the backend.",
+      "acceptanceCriteria": [
+        "Images exist under frontend/public/assets/generated and are referenced directly by the frontend.",
+        "The homepage includes at least one hero image and one logo/mark image from the generated assets."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/sabs-kitchen-hero.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated hero illustration asset at the exact path frontend/public/assets/generated/sabs-kitchen-hero.dim_1600x900.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/sabs-kitchen-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated logo/mark asset at the exact path frontend/public/assets/generated/sabs-kitchen-logo.dim_512x512.png."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Reference and render the static images directly from frontend/public/assets/generated/sabs-kitchen-hero.dim_1600x900.png (hero) and frontend/public/assets/generated/sabs-kitchen-logo.dim_512x512.png (logo/mark) within the homepage layout, ensuring responsive sizing and accessibility (alt text in English)."
+        }
+      ]
+    }
+  ]
+}
